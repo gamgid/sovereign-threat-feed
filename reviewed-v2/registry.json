@@ -5,35 +5,35 @@
     "chains": [
       {
         "chainID": 1,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       },
       {
         "chainID": 10,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       },
       {
         "chainID": 56,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       },
       {
         "chainID": 137,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       },
       {
         "chainID": 8453,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       },
       {
         "chainID": 42161,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       },
       {
         "chainID": 84532,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       },
       {
         "chainID": 11155111,
-        "reviewedAt": 1795185559000
+        "reviewedAt": 1796140669000
       }
     ]
   },
