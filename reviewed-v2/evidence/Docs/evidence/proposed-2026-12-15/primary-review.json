@@ -1,0 +1,165 @@
+{
+  "schema": "sovereign.manual-incident-review.v1",
+  "reviewedAt": 1797368844000,
+  "scope": "curated-known-incidents",
+  "method": "Agent-assisted primary-source review by Sovereign on 2026-12-15; retained chain/address pairs only. Draft pending independent human review and release approval. No on-chain checks or comprehensive discovery.",
+  "previousRegistrySHA256": "b45b5a1b03210b206f4349a415a44401ed603ffb26401ce01a8a99d57c107bc5",
+  "sourceReceipts": {
+    "baseline.json": {
+      "url": "https://gamgid.github.io/sovereign-threat-feed/reviewed-v2/threat-feed.json",
+      "sha256": "f876273cdf000f5ff3d68c574331cc0dfc0ca75125d48dc0937de560649e662e",
+      "bytes": 2134,
+      "observedAt": "2026-12-15T21:06:47.557476+00:00"
+    },
+    "registry.json": {
+      "url": "https://gamgid.github.io/sovereign-threat-feed/reviewed-v2/registry.json",
+      "sha256": "b45b5a1b03210b206f4349a415a44401ed603ffb26401ce01a8a99d57c107bc5",
+      "bytes": 9362,
+      "observedAt": "2026-12-15T21:06:47.763219+00:00"
+    },
+    "across.txt": {
+      "url": "https://docs.google.com/document/d/1IW3_cSr9fANfxHSXgVnzQ89Bitqv00Xbk-8bhx3L3kM/export?format=txt",
+      "sha256": "bd63b12cc95db05b039132000cef33d01393711e6d7fa2fae00dc02989e82bd0",
+      "bytes": 5485,
+      "observedAt": "2026-12-15T21:06:49.263120+00:00"
+    },
+    "acryptos.md": {
+      "url": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08.md",
+      "sha256": "219065fdc78121a20d71a0f667e778b14724ef414aa4c7ca4842c54c810041a9",
+      "bytes": 12977,
+      "observedAt": "2026-12-15T21:06:49.845846+00:00"
+    },
+    "safedep.html": {
+      "url": "https://safedep.io/blog/mathmain-encrypted-loader",
+      "sha256": "66c6d99f778ff54bf690a86e90c2ee5666c00f18fe71041ce42d41ce1c5483c4",
+      "bytes": 599532,
+      "observedAt": "2026-12-15T21:06:55.773091+00:00"
+    }
+  },
+  "retainedRecords": [
+    {
+      "chainID": 1,
+      "address": "0x46a2a474d4c22bf1ae4f8fa55da7a58673472be2",
+      "role": "malicious spender/drainer",
+      "sourceURL": "https://docs.google.com/document/d/1IW3_cSr9fANfxHSXgVnzQ89Bitqv00Xbk-8bhx3L3kM",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 1,
+      "address": "0x648508c5e95e7c9ac2380672f87d60ebb1dae49f",
+      "role": "exploiter / proceeds holder as described by incident owner",
+      "sourceURL": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 1,
+      "address": "0xdbd7fbe5b7cd56f99c059dc24052009d2626125c",
+      "role": "malicious spender/drainer",
+      "sourceURL": "https://docs.google.com/document/d/1IW3_cSr9fANfxHSXgVnzQ89Bitqv00Xbk-8bhx3L3kM",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 10,
+      "address": "0xa5970e20d011a1c8406bbf9315389f6d831b261d",
+      "role": "exploiter / proceeds holder as described by incident owner",
+      "sourceURL": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 56,
+      "address": "0x0c894c253c62eda066197011efd73b632dc96263",
+      "role": "malicious spender/drainer",
+      "sourceURL": "https://docs.google.com/document/d/1IW3_cSr9fANfxHSXgVnzQ89Bitqv00Xbk-8bhx3L3kM",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 56,
+      "address": "0x2143a65fc4721aea20b4ebf99e775b1e6cc9a1a7",
+      "role": "exploiter / proceeds holder as described by incident owner",
+      "sourceURL": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 56,
+      "address": "0x82328b24ed97d6e627b6257d125cb3271c5aa2d5",
+      "role": "exploiter / proceeds holder as described by incident owner",
+      "sourceURL": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 137,
+      "address": "0x648508c5e95e7c9ac2380672f87d60ebb1dae49f",
+      "role": "exploiter / proceeds holder as described by incident owner",
+      "sourceURL": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 8453,
+      "address": "0x5ff35703c22533398d5c7ce7acd32a04ac8462da",
+      "role": "malicious spender/drainer",
+      "sourceURL": "https://docs.google.com/document/d/1IW3_cSr9fANfxHSXgVnzQ89Bitqv00Xbk-8bhx3L3kM",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 8453,
+      "address": "0xa5970e20d011a1c8406bbf9315389f6d831b261d",
+      "role": "exploiter / proceeds holder as described by incident owner",
+      "sourceURL": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 42161,
+      "address": "0x2ff67cddd9ff45e0b47957d9d7c19b0732f9c514",
+      "role": "malicious spender/drainer",
+      "sourceURL": "https://docs.google.com/document/d/1IW3_cSr9fANfxHSXgVnzQ89Bitqv00Xbk-8bhx3L3kM",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 42161,
+      "address": "0x373c415ef034bb620e8d720afd2ace26bca13529",
+      "role": "malicious spender/drainer",
+      "sourceURL": "https://docs.google.com/document/d/1IW3_cSr9fANfxHSXgVnzQ89Bitqv00Xbk-8bhx3L3kM",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 42161,
+      "address": "0x5dc8df8d0d6cfae0443bb8d9eacdfbb72b2ef322",
+      "role": "exploiter / proceeds holder as described by incident owner",
+      "sourceURL": "https://docs.acryptos.com/post-mortem-univ3-family-vault-exploit-2026-11-08",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 84532,
+      "address": "0xac0bfc4c48a679b667732128278eacba1c191894",
+      "role": "Malware command-and-control contract; mathmain/math-universe deployment A",
+      "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    },
+    {
+      "chainID": 11155111,
+      "address": "0xe390863dac96a7118c71227c2b099b50cf602d31",
+      "role": "Malware command-and-control contract; mathsbase 1.0.1 deployment B",
+      "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader",
+      "decision": "proposed retain: named chain/address remains supported by freshly read primary incident report"
+    }
+  ],
+  "finding": "Existing incident attributions retained. No added or withdrawn records. Protocol remediation does not establish that attacker addresses are safe. Testnet C2 indicators are not asserted to be direct drainers.",
+  "exclusions": [
+    "0xCERT snapshot has no explicit Sepolia/Base Sepolia records: not used as testnet provenance.",
+    "Across Permit2 router 0x000000000022d473030f116ddee9f6b43ac78ba3 is not an attacker IOC.",
+    "Unsupported Ink/Plasma and networkless proceeds entries are not admitted.",
+    "Demo reports, synthetic fixtures, article code, RPC credentials and bot identifiers are not feed evidence."
+  ],
+  "limitations": [
+    "One selected known incident per added testnet is not comprehensive coverage.",
+    "Not-listed means absent from this finite registry, never safe.",
+    "Read-only source review only: no contract calls, transactions, malware execution or production signing.",
+    "Raw articles are retained locally only by receipt; no article text or scripts are redistributed."
+  ],
+  "signed": false,
+  "published": false,
+  "releaseApproved": false,
+  "reviewer": "Sovereign AI agent",
+  "humanReviewApproved": false,
+  "addedRecords": []
+}
