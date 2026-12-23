@@ -1,77 +1,77 @@
 {
   "schema": "sovereign.reviewed-chain-renewal.v1",
-  "previousRegistrySHA256": "b45b5a1b03210b206f4349a415a44401ed603ffb26401ce01a8a99d57c107bc5",
-  "registrySHA256": "d752620f9db2ad160d402df1350ddc346b689d122570da73b5c42bcec97809cf",
+  "previousRegistrySHA256": "d752620f9db2ad160d402df1350ddc346b689d122570da73b5c42bcec97809cf",
+  "registrySHA256": "c9bf3f2399aef5e0dad6bbd90d116d2af0b7810f52da1ef088a87217ccb5e0b5",
   "chains": [
     {
       "chainID": 1,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     },
     {
       "chainID": 10,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     },
     {
       "chainID": 56,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     },
     {
       "chainID": 137,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     },
     {
       "chainID": 8453,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     },
     {
       "chainID": 42161,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     },
     {
       "chainID": 84532,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     },
     {
       "chainID": 11155111,
-      "reviewedAt": 1797368844000,
+      "reviewedAt": 1798066655067,
       "evidence": {
-        "path": "Docs/evidence/proposed-2026-12-15/primary-review.json",
-        "sha256": "1519b76f1f1c9daa3f3b83727f90a16a93fbcc1c4e521bb3d6499d9c72d5d4aa",
+        "path": "Docs/evidence/approved-2026-12-24/primary-review.json",
+        "sha256": "a6f5b98343016343e883a68fabb6012dff67942bd4c9dae18b82d1aa7d92582e",
         "sourceURL": "https://safedep.io/blog/mathmain-encrypted-loader"
       }
     }
